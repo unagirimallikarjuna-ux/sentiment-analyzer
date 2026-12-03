@@ -1,0 +1,6 @@
+{
+  "name": "AeroSentiment — Airline Tweet NLP & Sentiment Workbench",
+  "description": "Interactive three-class sentiment analysis workbench implementing the NLTK negation-aware preprocessing pipeline, TF-IDF Linear SVM, Logistic Regression, Naive Bayes classifiers, and experimental benchmarks on 14,407 US Airline tweets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
